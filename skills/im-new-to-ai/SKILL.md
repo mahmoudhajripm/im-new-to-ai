@@ -1,6 +1,10 @@
 ---
 name: im-new-to-ai
-description: Guides someone from a plain-language goal ("I want to save time at work", "I want to make videos", "I'm new to AI") to a verified recommendation of which Claude skills and connectors to use, how to use them, and why, with a simple option and a more powerful option. Use this whenever the user says they are new to AI, asks what they can do with AI, what to try, which skill, connector or tool fits a goal, or how to get started, even if they never say "skill" or "connector".
+description: Turns a plain-language goal into a verified recommendation of which skills and connectors to use, how and why. Use when someone is new to AI or asks what to try, or which skill or connector fits.
+license: MIT
+metadata:
+  author: Mahmoud Hajri
+  version: "0.2"
 ---
 
 # I'm New to AI
@@ -21,10 +25,10 @@ Read their level from how they write instead of interrogating them. Use the leve
 
 Recommendations are only useful if they match this session. Check:
 
-- **Skills**: the skills listed in the session; use ListSkills or SearchSkills when available.
-- **Connectors**: the connected apps; use ListConnectors when available, and SearchMcpRegistry for apps that fit the goal but are not connected.
+- **Skills**: the skills listed in the session.
+- **Connectors**: the connected apps, plus the connectors directory for apps that fit the goal but are not connected.
 
-Keep what is already available separate from what would need to be added. If a tool for this check does not exist in the session, say so and rely on web verification in step 3.
+Tool names differ between apps, so use whatever listing and search tools the session offers. Keep what is already available separate from what would need to be added. If the session has no way to check, say so and rely on web verification in step 3.
 
 ### 3. Verify before recommending
 
@@ -48,5 +52,6 @@ Run the checklist in `references/sources.md` ("Final check"). If a check fails, 
 
 - Suggest one next step, not a whole curriculum. Offer to go further only if they ask.
 - Connectors can read and act on personal or business data. Name what access a connector gives and suggest the least access that does the job.
+- A skill from a third party can contain instructions or code that reach outside services. When recommending a community skill, tell the person to read it before enabling it.
 - Never ask for passwords, keys or tokens in chat.
 - For legal, financial or medical goals, give general information and recommend human review of important outputs.

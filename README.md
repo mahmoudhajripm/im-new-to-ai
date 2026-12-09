@@ -27,11 +27,15 @@ skills/im-new-to-ai/
 
 ## Install
 
-Download or clone this repository, then add the `skills/im-new-to-ai` folder where your Claude app or Claude Code manages skills. Follow the current official instructions for your app: https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices
+**Claude (web and desktop):** zip the `im-new-to-ai` folder (the folder itself at the top of the ZIP), then go to Customize > Skills > "+" > Create skill > Upload a skill. Skills need code execution enabled. Official steps: https://support.claude.com/en/articles/12512180-use-skills-in-claude
+
+**Claude Code:** copy the `im-new-to-ai` folder to `~/.claude/skills/`. Official docs: https://code.claude.com/docs/en/skills
+
+Steps were checked on 2026-12-09; the apps change, so the official pages win if they differ.
 
 ## Contribute
 
-Corrections and improvements are welcome through issues and pull requests. When you change a factual claim, include the official source and the date you checked it.
+Corrections and improvements are welcome through issues and pull requests. When you change a factual claim, include the official source and the date you checked it. Keep the `description` in `SKILL.md` at 200 characters or fewer, the limit for skills uploaded to Claude.ai.
 
 ## License
 

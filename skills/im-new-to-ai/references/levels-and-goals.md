@@ -7,7 +7,7 @@ Place the person on a level from their words, then aim one step above it, not mo
 | Level | Name | Signs | First useful step |
 |---|---|---|---|
 | 0 | Understanding | "What is AI?", never used an assistant | Ask a real question they care about and judge the answer together |
-| 1 | Using | Uses a chatbot, answers feel generic | Give context, a role and a format in the prompt |
+| 1 | Using | Uses a chatbot, answers feel generic | Be clear and specific: give context, say who the answer is for, and ask for a format |
 | 2 | Applying | Uses AI for tasks at work or study | Upload a document, ask for a structured result, then verify it |
 | 3 | Exploring | Knows basics, wants more | Projects, skills, connectors, research mode, agents |
 | 4 | Building | Wants workflows, automations or apps | Automate one repeated task; coding help only if they want it |

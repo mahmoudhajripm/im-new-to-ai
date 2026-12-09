@@ -1,5 +1,14 @@
 # Sources and verification
 
+## Contents
+
+- Source priority
+- Starting points for Claude
+- Facts checked on 2026-12-09
+- Open conflict between sources
+- Verification protocol
+- Final check
+
 ## Source priority
 
 1. Official documentation and help centers of the product being discussed.
@@ -10,28 +19,50 @@ Skip forums and SEO listicles unless a user asks what people say.
 
 ## Starting points for Claude
 
-These pages were reviewed when the skill was written (2026-12-09). Open them again before relying on them: details change.
+Open these again before relying on them: details change.
 
-- Connectors overview and how to connect: https://support.claude.com/en/articles/11176164
-- Connectors directory (verified vs community connectors): https://claude.com/docs/connectors/directory
-- Agent Skills authoring best practices: https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices
-- Agent Skills open format: https://agentskills.io/
-
-Facts taken from those pages that shape this skill:
-
-- The directory has verified and community connectors, and verification is not a security audit.
-- Custom connectors reach services Anthropic has not verified, so only trusted organizations should be connected.
-- Free users are limited to one custom connector (confirm current limits before quoting).
-- On Team and Enterprise plans an owner enables connectors for the organization first.
+- Use skills in Claude (plans, upload steps): https://support.claude.com/en/articles/12512180-use-skills-in-claude
+- Skills in Claude Code (folders): https://code.claude.com/docs/en/skills
+- Connectors: https://support.claude.com/en/articles/11176164-use-connectors
+- Connectors directory: https://claude.com/docs/connectors/directory
+- Skill authoring rules: https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices
+- Agent Skills open format: https://agentskills.io/specification
+- Prompting basics: https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/be-clear-and-direct
 
 For other assistants (ChatGPT, Gemini, Copilot, Perplexity, etc.), search for that vendor's official help center in the current conversation. Never guess a URL.
+
+## Facts checked on 2026-12-09
+
+Skills
+- Skills are offered on Free, Pro, Max, Ultra, Team and Enterprise plans, and need code execution enabled. Users add their own in Customize > Skills.
+- To add a custom skill in Claude: Customize > Skills > "+" > "Create skill" > "Upload a skill", then upload a ZIP of the skill folder. The folder name must match the skill name.
+- Custom uploaded skills are private to the account until shared.
+- Claude.ai limits skill descriptions to 200 characters (the open specification allows 1024).
+- Claude Code reads personal skills from `~/.claude/skills/<skill-name>/SKILL.md`.
+- Skill rules: name up to 64 characters, lowercase letters, numbers and hyphens; description required; body under 500 lines; references one level deep.
+
+Connectors
+- The directory has verified and community connectors. Verification is not a security audit.
+- Custom connectors are available on Free, Pro, Max, Ultra, Team and Enterprise; Free is limited to one custom connector. Anthropic has not verified custom connectors, so connect only trusted servers and review permissions.
+- On Team and Enterprise an Owner enables a connector first; each member still signs in individually. On Team, members without permission see a Request button.
+- Connectors are added from Customize > Connectors, or from the "+" menu in a chat.
+- Claude can suggest connectors during a conversation; this can be turned off with the Connector search toggle in Settings > Capabilities.
+
+Prompting
+- Official guidance: give context, be specific about what you want, and use examples. A useful test: show the prompt to a colleague with no context; if they are confused, the assistant likely will be too.
+
+Note on freshness: the connectors directory page was served from a stored copy dated 2026-10-31. Re-check it when precision matters.
+
+## Open conflict between sources
+
+Adding connectors on phones: one help article says it is not possible to add connectors on iOS or Android, another says installing on mobile is in beta and that desktop and web remain the main path. Until clarified, tell beginners to add connectors on the web or desktop app, and label mobile as "Needs verification".
 
 ## Verification protocol
 
 1. List the claims that can go stale: feature exists, who gets it (free or paid plan), price, limits, region, setup steps.
 2. Search each distinct claim separately, official source first.
 3. Record for each: claim, source URL, date checked. Use the format `Last verified: YYYY-MM-DD`.
-4. If sources disagree, say so and prefer the most recent official page.
+4. If sources disagree, say so and prefer the most recent official page; if it stays unclear, write "Needs verification".
 5. If nothing confirms it, write "Needs verification" next to it.
 
 Availability labels to use when relevant: available to everyone, free plan, paid plan, limited rollout, region-dependent, experimental, discontinued.
