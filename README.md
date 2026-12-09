@@ -37,6 +37,15 @@ Steps were checked on 2026-12-09; the apps change, so the official pages win if 
 
 Corrections and improvements are welcome through issues and pull requests. When you change a factual claim, include the official source and the date you checked it. Keep the `description` in `SKILL.md` at 200 characters or fewer, the limit for skills uploaded to Claude.ai.
 
+## Author
+
+**Mahmoud Hajri**, Senior Digital & AI Transformation Advisor (strategic communications, media innovation, AI adoption).
+
+- GitHub: https://github.com/mahmoudhajripm
+- Website: https://mahmoudhajripm.github.io
+
+Questions, ideas or collaboration: open an issue on this repository or reach out through the links above.
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
