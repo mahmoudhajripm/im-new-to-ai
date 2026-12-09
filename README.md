@@ -49,4 +49,4 @@ Questions, ideas or collaboration: open an issue on this repository or reach out
 
 ## License
 
-MIT, see [LICENSE](LICENSE).
+Apache License 2.0, see [LICENSE](LICENSE).

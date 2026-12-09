@@ -1,7 +1,7 @@
 ---
 name: im-new-to-ai
 description: Turns a plain-language goal into a verified recommendation of which skills and connectors to use, how and why. Use when someone is new to AI or asks what to try, or which skill or connector fits.
-license: MIT
+license: Apache-2.0
 metadata:
   author: Mahmoud Hajri
   version: "0.3"
