@@ -5,7 +5,7 @@
 - Source priority
 - Starting points for Claude
 - Facts checked on 2026-12-09
-- Open conflict between sources
+- Conflicts between sources
 - Verification protocol
 - Final check
 
@@ -48,19 +48,29 @@ Connectors
 - Connectors are added from Customize > Connectors, or from the "+" menu in a chat.
 - Claude can suggest connectors during a conversation; this can be turned off with the Connector search toggle in Settings > Capabilities.
 
+Gmail and Google Calendar connectors (help center page marked "Updated this week", no exact date)
+- Gmail: search and read emails, draft, send, reply, forward, manage labels and threads. Calendar: view events, create, update and delete events, find availability, respond to invitations.
+- Plans: described as available for all users on Claude and Claude Desktop; on Team and Enterprise an Owner enables them first.
+- Claude acts with the connected account's own permissions. Outside Auto mode it asks for approval before each send, reply or forward; in Auto mode these can run without asking and the automated check can miss risky actions. The page does not say whether calendar changes need approval.
+- Older stored copies of the claude.com connector pages (dated 2026-10-20) describe these connectors as read-only and limit them to Pro, Max, Team and Enterprise. Treat those copies as outdated and prefer the help center.
+
 Prompting
 - Official guidance: give context, be specific about what you want, and use examples. A useful test: show the prompt to a colleague with no context; if they are confused, the assistant likely will be too.
 
 Note on freshness: the connectors directory page was served from a stored copy dated 2026-10-31. Re-check it when precision matters.
 
-## Open conflict between sources
+## Conflicts between sources
+
+Rule: a live official help page beats a stored copy or a page with an older date. Say which one you preferred. If neither is clearly newer, report both and send the person to the plan page or the permission screen.
+
+Microsoft 365 (Outlook) connector: not verified yet. Search for its official help page; do not guess the URL.
 
 Adding connectors on phones: one help article says it is not possible to add connectors on iOS or Android, another says installing on mobile is in beta and that desktop and web remain the main path. Until clarified, tell beginners to add connectors on the web or desktop app, and label mobile as "Needs verification".
 
 ## Verification protocol
 
-1. List the claims that can go stale: feature exists, who gets it (free or paid plan), price, limits, region, setup steps.
-2. Search each distinct claim separately, official source first.
+1. List the claims that can go stale and decide the recommendation: feature exists, who gets it (free or paid plan), price, limits, region, setup steps. Limit this to the options you will name.
+2. Find an official source for each claim (search, then open the page). Facts listed above as checked today do not need a second look unless the person's question depends on a detail they do not cover.
 3. Record for each: claim, source URL, date checked. Use the format `Last verified: YYYY-MM-DD`.
 4. If sources disagree, say so and prefer the most recent official page; if it stays unclear, write "Needs verification".
 5. If nothing confirms it, write "Needs verification" next to it.
@@ -72,7 +82,7 @@ Availability labels to use when relevant: available to everyone, free plan, paid
 Before sending a recommendation, confirm each line:
 
 - [ ] The goal is restated in the user's own terms.
-- [ ] Every skill and connector named exists (seen in the session list or on an official page).
+- [ ] Every skill and connector named exists (seen in the session list or on an official page). For community items, "exists" is all you know: say you have not reviewed them.
 - [ ] Every price, plan or limit claim has a source and a date, or is marked "Needs verification".
 - [ ] Community-made items are labelled; nothing is called safe or reliable without evidence.
 - [ ] Option A is genuinely beginner-friendly and needs no programming.

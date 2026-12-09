@@ -1,6 +1,6 @@
 # Output template
 
-Use this structure. Keep it short enough to read in two minutes. Drop a section only if it truly does not apply.
+Use this structure. Aim for a read of about three minutes; a safety question or a price table may need more, so cut words, not verification. Drop a section only if it truly does not apply. When the goal is about a kind of tool, "Use" can name third-party apps, labelled as such.
 
 ```markdown
 ## Your goal
@@ -14,6 +14,7 @@ One sentence in the user's words.
 
 ## Option B: the more powerful way
 - **Use:** <skills and connectors>
+- **Already in your session:** yes / no
 - **How to start:** 2 to 4 plain steps
 - **Why this fits:** one or two sentences
 - **Trade-off:** what it costs in setup, access or money
@@ -33,6 +34,8 @@ One thing to try next.
 Last verified: YYYY-MM-DD
 Sources: [Title](URL), ...
 ```
+
+One date line and a source list are enough when all sources agree. Add the source next to a claim when sources disagree or when a page is a stored copy.
 
 ## Example (shortened)
 
