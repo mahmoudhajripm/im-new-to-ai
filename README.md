@@ -41,6 +41,7 @@ Corrections and improvements are welcome through issues and pull requests. When 
 
 **Mahmoud Hajri**, Senior Digital & AI Transformation Advisor (strategic communications, media innovation, AI adoption).
 
+- LinkedIn: https://www.linkedin.com/in/mahmoud-hajri/
 - GitHub: https://github.com/mahmoudhajripm
 - Website: https://mahmoudhajripm.github.io
 
